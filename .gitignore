@@ -1,0 +1,43 @@
+# Secrets and credentials
+.env
+.env.*
+*.key
+*.pem
+*credentials*
+*secret*
+*password*
+*.kdbx
+
+# HTB VPN configs
+*.ovpn
+*.conf.vpn
+
+# Local labs, datasets, models (keep these off GitHub)
+labs/
+data/
+datasets/
+*.csv
+*.zip
+*.tar.gz
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.safetensors
+*.h5
+*.onnx
+*.npy
+*.npz
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
