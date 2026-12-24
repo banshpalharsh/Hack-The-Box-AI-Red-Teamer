@@ -3,6 +3,10 @@
 > Written from general ML knowledge, not from the Academy module. The section list is in [SESSIONS.md](SESSIONS.md). Your own notes from each session go in [NOTES.md](NOTES.md).
 > Reported to be theory-only (no labs). Why it matters for red teaming: every later attack targets one of these model families, so you need to know what "the model" is actually computing.
 
+## Easy notes (quick revision)
+Simple examples, memory tricks and a 1-minute test for each section:
+1. [AI, ML and DL made simple](easy-notes/01-introduction-to-machine-learning.md)
+
 ## Big picture
 - **AI ⊃ ML ⊃ Deep Learning ⊃ Generative AI / LLMs.**
 - ML = learn a function `f(x) → y` from data instead of hand-writing rules.
